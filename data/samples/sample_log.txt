@@ -1,0 +1,4 @@
+2026-04-01 10:15:22 INFO COMMS Link established
+2026-04-01 10:15:25 WARN SENSOR Temperature threshold exceeded
+2026-04-01 10:15:31 ERROR MOTOR Motor start failure code=E42
+2026-04-01 10:15:40 INFO SYSTEM Recovery attempt started
